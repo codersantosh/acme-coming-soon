@@ -17,9 +17,9 @@ class MetadataTest extends TestCase {
 		$main    = $this->file_contents( 'acme-coming-soon.php' );
 		$package = json_decode( $this->file_contents( 'package.json' ), true );
 
-		$this->assertMatchesRegularExpression( '/^ \* Version:\h+1\.0\.7$/m', $main );
-		$this->assertStringContainsString( "define( 'ACME_COMING_SOON_VERSION', '1.0.7' );", $main );
-		$this->assertSame( '1.0.7', $package['version'] );
+		$this->assertMatchesRegularExpression( '/^ \* Version:\h+1\.0\.8$/m', $main );
+		$this->assertStringContainsString( "define( 'ACME_COMING_SOON_VERSION', '1.0.8' );", $main );
+		$this->assertSame( '1.0.8', $package['version'] );
 	}
 
 	public function test_support_headers_are_correct(): void {
@@ -31,15 +31,15 @@ class MetadataTest extends TestCase {
 		$this->assertDoesNotMatchRegularExpression( '/^ \* Tested up to:/m', $main );
 		$this->assertMatchesRegularExpression( '/^Requires at least: 7\.0$/m', $readme );
 		$this->assertMatchesRegularExpression( '/^Requires PHP: 8\.3$/m', $readme );
-		$this->assertMatchesRegularExpression( '/^Tested up to: 7\.1$/m', $readme );
-		$this->assertMatchesRegularExpression( '/^Stable tag: 1\.0\.7$/m', $readme );
+		$this->assertMatchesRegularExpression( '/^Tested up to: 7.2$/m', $readme );
+		$this->assertMatchesRegularExpression( '/^Stable tag: 1.0.8$/m', $readme );
 	}
 
 	public function test_readme_contains_only_current_changelog(): void {
 		$readme = $this->file_contents( 'readme.txt' );
 
 		$this->assertSame( 1, preg_match_all( '/^=\h*[0-9]+\.[0-9]+(?:\.[0-9]+)*\h*=\h*$/m', $readme ) );
-		$this->assertStringContainsString( '= 1.0.7 =', $readme );
+		$this->assertStringContainsString( '= 1.0.8 =', $readme );
 		$this->assertStringContainsString( 'Full changelog: changelog.txt', $readme );
 	}
 }

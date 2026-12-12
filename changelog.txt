@@ -1,5 +1,8 @@
 == Changelog ==
 
+= 1.0.8 =
+* Updated: Tested up to WordPress 7.2.
+
 = 1.0.7 =
 * Changed: Raised minimum WordPress requirement to 7.0 and PHP requirement to 8.3
 * Changed: Confirmed compatibility with WordPress 7.0 and 7.1

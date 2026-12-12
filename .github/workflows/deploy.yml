@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       ref:
-        description: Git ref to build (dry runs may use any ref; publishing requires v1.0.7)
+        description: Git ref to build (dry runs may use any ref; publishing requires v1.0.8)
         required: true
         type: string
       dry_run:
@@ -23,7 +23,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  EXPECTED_VERSION: '1.0.7'
+  EXPECTED_VERSION: '1.0.8'
   PLUGIN_SLUG: acme-coming-soon
 
 jobs:
@@ -63,14 +63,14 @@ jobs:
 
           if [[ "$EVENT_NAME" == 'release' ]]; then
             if [[ ! "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+(\.[0-9]+)*$ ]]; then
-              echo "Release tag must look like v1.0.7; received '$RELEASE_TAG'." >&2
+              echo "Release tag must look like v1.0.8; received '$RELEASE_TAG'." >&2
               exit 1
             fi
             release_tag="$RELEASE_TAG"
             release_url="$RELEASE_PAGE_URL"
           elif [[ "$INPUT_DRY_RUN" == 'false' ]]; then
             if [[ ! "$INPUT_REF" =~ ^v[0-9]+\.[0-9]+(\.[0-9]+)*$ ]]; then
-              echo "Manual publishing requires the exact v1.0.7 tag; received '$INPUT_REF'." >&2
+              echo "Manual publishing requires the exact v1.0.8 tag; received '$INPUT_REF'." >&2
               exit 1
             fi
             if ! git show-ref --verify --quiet "refs/tags/${INPUT_REF}"; then

@@ -10,7 +10,7 @@ Activate the Coming Soon (Maintenance) Mode with a simple click to redirect visi
 
 Ideal for new blog or site development, as well as updates and maintenance for existing sites. Redirecting visitors to a specially designed page ensures a smooth user experience, allowing you to communicate changes and expected operational timelines.
 
-**Version:** 1.0.7
+**Version:** 1.0.8
 **Requires at least:** WordPress 7.0 / PHP 8.3
 **Tested up to:** WordPress 7.1
 
