@@ -10,7 +10,7 @@
 define( 'ABSPATH', sys_get_temp_dir() . '/' );
 define( 'ACME_COMING_SOON_PATH', dirname( __DIR__ ) . '/' );
 define( 'ACME_COMING_SOON_URL', 'https://example.com/wp-content/plugins/acme-coming-soon/' );
-define( 'ACME_COMING_SOON_VERSION', '1.0.7' );
+define( 'ACME_COMING_SOON_VERSION', '1.0.8' );
 define( 'ACME_COMING_SOON_PLUGIN_NAME', 'acme-coming-soon' );
 define( 'ACME_COMING_SOON_OPTION_NAME', 'acme_coming_soon_options' );
 define( 'OBJECT', 'OBJECT' );

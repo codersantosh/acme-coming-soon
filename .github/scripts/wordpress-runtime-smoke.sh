@@ -22,7 +22,7 @@ fail() {
 
 [[ "$WP_VERSION" == '7.0.9' || "$WP_VERSION" == '7.1.5' ]] \
 	|| fail "Unsupported runtime WordPress version: $WP_VERSION"
-[[ "$EXPECTED_VERSION" == '1.0.7' ]] || fail "This runtime suite requires version 1.0.7."
+[[ "$EXPECTED_VERSION" == '1.0.8' ]] || fail "This runtime suite requires version 1.0.8."
 
 PROJECT_ROOT="$(realpath "${GITHUB_WORKSPACE:-$(pwd)}")"
 DB_HOST="${DB_HOST:-127.0.0.1:3306}"

@@ -37,6 +37,9 @@ const AdminHeader = () => {
 			isSticky
 			logo={ {
 				src: AcmeComingSoonLocalize.white_label.dashboard.logo,
+				imgProps: {
+					style: { maxWidth: '50px', height: 'auto' },
+				},
 			} }
 			primaryNav={ {
 				navs: primaryNav,

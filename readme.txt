@@ -2,9 +2,9 @@
 Contributors: patternswp, codersantosh
 Tags: maintenance mode, coming soon, page builder, under construction, unavailable page
 Requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.0.7
+Stable tag: 1.0.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -88,22 +88,6 @@ The plugin sends no-cache headers and triggers cache-purge actions when settings
 
 == Changelog ==
 
-= 1.0.7 =
-* Changed: Raised minimum WordPress requirement to 7.0 and PHP requirement to 8.3
-* Changed: Confirmed compatibility with WordPress 7.0 and 7.1
-* Security: Hardened maintenance-mode access checks and public content boundaries
-* Security: Slug exclusions no longer match query strings or unrelated path fragments
-* Security: IP exclusions now require exact address matches
-* Fixed: Administrator access now uses the correct capability
-* Fixed: Search-bot exclusion now uses the configured setting
-* Fixed: Missing User-Agent requests no longer produce notices
-* Fixed: Invalid or missing maintenance pages now fail closed with HTTP 503
-* Fixed: Maintenance-page detection now uses the queried object
-* Security: Partial settings updates preserve sibling values and validate the merged configuration
-* Security: Closed the core /wp/v2/settings exposure for plugin options
-* Fixed: Pattern registration no longer depends on a loopback HTTP request
-* Fixed: Added IP and slug rows no longer throw a JavaScript error
-* Fixed: Replaced stale translation domains and regenerated translation templates
-* Added: Guarded single-site and multisite uninstall cleanup
-* Added: Automated PHPUnit, WordPress runtime, browser, package, and Plugin Check CI
-* Added: Reproducible release artifacts and protected WordPress.org deployment
+= 1.0.8 =
+* Updated: Tested up to WordPress 7.2.
+
